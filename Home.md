@@ -1,4 +1,4 @@
-#1. 1. > 1.  Anfu
+# Anfu
 [![GPLv3 License](https://img.shields.io/badge/License-GPL%20v3-yellow.svg)](https://opensource.org/licenses/)
 ![Contribution](https://img.shields.io/badge/Contributions-Welcome-<brightgreen>)
 ![language](https://badgen.net/badge/Language/Python/cyan)
